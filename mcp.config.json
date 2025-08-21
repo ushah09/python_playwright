@@ -1,0 +1,7 @@
+{
+  "project": "PythonPlaywright",
+  "testDir": "tests",
+  "reportDir": "mcp-reports",
+  "timeout": 30000,
+  "retries": 1
+}
